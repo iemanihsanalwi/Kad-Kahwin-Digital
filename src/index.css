@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FDFBF7;
+  --color-burgundy: #5C1622;
+  --color-espresso: #3B1E22;
+  --color-gold: #D4AF37;
+  --color-sage: #8A9A86;
+  --color-peach: #E8B87D;
+  --color-champagne: #F3E5AB;
+
+  --font-serif-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Alex Brush", cursive;
+  --font-sans-ui: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-arabic: "Amiri", Georgia, serif;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans-ui);
+    background-color: #efece4;
+    color: #3b1e22;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@keyframes eq-bar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.animate-eq-1 {
+  animation: eq-bar 0.85s ease-in-out infinite;
+}
+
+.animate-eq-2 {
+  animation: eq-bar 0.65s ease-in-out 0.2s infinite;
+}
+
+.animate-eq-3 {
+  animation: eq-bar 0.95s ease-in-out 0.35s infinite;
+}
+
+.stage-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.stage-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.stage-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.35);
+  border-radius: 9999px;
+}

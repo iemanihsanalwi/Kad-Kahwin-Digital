@@ -1,0 +1,260 @@
+{
+  "couple": {
+    "groom": {
+      "fullName": "Ieman Ihsan Bin Alwi",
+      "shortName": "Ieman",
+      "title": "Pengantin Lelaki",
+      "fatherName": "Alwi bin Mohd Yunus",
+      "motherName": "Sakinah binti Salleh",
+      "orderInFamily": "Putera bongsu kepada",
+      "bio": "Bersyukur dipertemukan dengan bidadari hati yang melengkapi setiap langkah hidupku.",
+      "instagram": "https://www.instagram.com/iemanihsan/"
+    },
+    "bride": {
+      "fullName": "Alya Athirah binti Aziz",
+      "shortName": "Alya",
+      "title": "Pengantin Perempuan",
+      "fatherName": "Aziz bin Jamiran",
+      "motherName": "Poniah binti Selamat",
+      "orderInFamily": "Puteri sulung kepada",
+      "bio": "Menemui ketenangan dan kebahagiaan abadi dalam ikatan suci yang diredhai Ilahi.",
+      "instagram": "https://www.instagram.com/alyaaathirah__/"
+    },
+    "familySideNote": "Walimatulurus Pihak Pengantin Lelaki & Perempuan"
+  },
+  "quote": {
+    "arabic": "وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً",
+    "translationMalay": "“Dan di antara tanda-tanda kebesaran-Nya ialah Dia menciptakan untukmu pasangan-pasangan dari jenismu sendiri, supaya kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.”",
+    "source": "Surah Ar-Rum : Ayat 21"
+  },
+  "event": {
+    "title": "Walimatulurus",
+    "invitationGreeting": "Assalamu'alaikum Warahmatullahi Wabarakatuh",
+    "invitationMessage": "Dengan penuh rasa kesyukuran ke hadrat Ilahi, kami sekeluarga dengan berbesar hati menjemput Dato' / Datin / Tuan / Puan / Encik / Cik serta seisi keluarga hadir ke majlis perkahwinan putera puteri kami bagi menyerikan lagi ikatan suci ini.",
+    "date": "2027-03-20",
+    "dateDisplay": "Sabtu, 20 Mac 2027",
+    "hijriDate": "12 Syawal 1448H",
+    "receptionTime": "11:00 Pagi - 4:00 Petang",
+    "akad": {
+      "date": "2027-03-20",
+      "time": "09:30 Pagi",
+      "venue": "Masjid Kariah Kampung Pachitan"
+    },
+    "resepsi": {
+      "date": "2027-03-20",
+      "time": "11:00 Pagi - 04:00 Petang",
+      "venue": "Dataran Pachitan"
+    },
+    "venueName": "Dataran Pachitan",
+    "venueHall": "",
+    "venueAddress": "N151, Kampung Pachitan, 71960 Port Dickson, Negeri Sembilan, Malaysia",
+    "parkingInfo": "Kawasan tempat letak kenderaan yang luas dan percuma disediakan di perkarangan Dataran Pachitan serta balai raya bersebelahan.",
+    "coordinates": {
+      "lat": 2.618290865086021,
+      "lng": 101.7624122153379
+    },
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3985.652161595914!2d101.7623693!3d2.6185856!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31cdedb60e4f4dd7%3A0xa535db8aa9faaa0e!2sDataran%20Pachitan!5e0!3m2!1sen!2smy!4v1792418483829!5m2!1sen!2smy",
+    "googleMapsUrl": "https://maps.app.goo.gl/aXYJXKk8gvvWNszP7",
+    "wazeUrl": "https://ul.waze.com/ul?place=ChIJ101PDrbtzTERDqr6qYrbNaU&ll=2.61809190%2C101.76251480&navigate=yes&utm_campaign=live_map&utm_source=waze_website&utm_medium=lm_share_location",
+    "dressCode": {
+      "title": "Tema & Kod Pakaian",
+      "description": "Pakaian Tradisional Melayu / Formal & Sopan (Bebas bergaya)",
+      "colorPalette": [
+        {
+          "name": "Sage Green",
+          "hex": "#8A9A86"
+        },
+        {
+          "name": "Soft Champagne",
+          "hex": "#F3E5AB"
+        },
+        {
+          "name": "Cream White",
+          "hex": "#FDFBF7"
+        },
+        {
+          "name": "Warm Gold",
+          "hex": "#D4AF37"
+        }
+      ]
+    },
+    "schedule": [
+      {
+        "time": "11:00 AM",
+        "title": "Ketibaan Tetamu Jemputan",
+        "description": "Alunan muzik gamelan & hidangan jamuan ringan pembuka selera.",
+        "iconName": "UserCheck"
+      },
+      {
+        "time": "12:30 PM",
+        "title": "Perarakan Masuk Pengantin",
+        "description": "Perarakan mempelai diiringi paluan kompang & selawat.",
+        "iconName": "Sparkles"
+      },
+      {
+        "time": "01:00 PM",
+        "title": "Bacaan Doa & Jamuan Makan Beradab",
+        "description": "Jamuan utama & persembahan santapan rohani.",
+        "iconName": "Heart"
+      },
+      {
+        "time": "02:00 PM",
+        "title": "Upacara Memotong Kek & Sesi Bergambar",
+        "description": "Sesi ramah mesra dan bergambar bersama para tetamu.",
+        "iconName": "Camera"
+      },
+      {
+        "time": "04:00 PM",
+        "title": "Majlis Bersurai",
+        "description": "Ucapan terima kasih & cenderahati kenang-kenangan.",
+        "iconName": "CheckCircle"
+      }
+    ]
+  },
+  "audio": {
+    "enabled": true,
+    "title": "Al I'tiraf - Abu Nawas (KARAOKE PIANO - FEMALE KEY)",
+    "artist": "Abu Nawas",
+    "src": "/audio/wedding-bgm.mp3?v=3",
+    "source": "/audio/wedding-bgm.mp3?v=3",
+    "autoPlayPrompt": true,
+    "autoLoop": true
+  },
+  "rsvp": {
+    "enabled": true,
+    "deadline": "2027-03-01",
+    "deadlineDisplay": "1 Mac 2027",
+    "maxPaxPerGuest": 5,
+    "allowKids": true
+  },
+  "contacts": [
+    {
+      "name": "Alwi (Bapa Pengantin Lelaki)",
+      "relation": "Bapa",
+      "phone": "+60123456789",
+      "whatsappMessage": "Salam Pakcik Alwi, tahniah atas perkahwinan anakanda Ieman & Alya! Saya ingin bertanya berkenaan majlis..."
+    },
+    {
+      "name": "Aziz (Bapa Pengantin Perempuan)",
+      "relation": "Bapa",
+      "phone": "+60198765432",
+      "whatsappMessage": "Salam Pakcik Aziz, tahniah atas perkahwinan anakanda Alya & Ieman! Saya ingin bertanya berkenaan majlis..."
+    },
+    {
+      "name": "Afiq (Koordinator Majlis)",
+      "relation": "Koordinator",
+      "phone": "+60133445566",
+      "whatsappMessage": "Salam Afiq, saya ingin bertanya berkenaan panduan arah / majlis perkahwinan Ieman & Alya..."
+    }
+  ],
+  "salamKaut": {
+    "enabled": true,
+    "bankName": "BANK ISLAM",
+    "accountName": "ALYA ATHIRAH BINTI AZIZ",
+    "accountNumber": "05049020373437",
+    "qrCodeUrl": "",
+    "instructionText": "Kongsikan kegembiraan dan iringan doa restu anda melalui salam kaut digital secara selamat dan mudah."
+  },
+  "wishlist": [
+    {
+      "id": "gift-1",
+      "title": "De'Longhi Dedica Espresso Machine",
+      "category": "Dapur",
+      "description": "Mesin kopi kompak untuk memulakan pagi kami bersama aroma segar.",
+      "priceEstimate": "RM 899.00",
+      "platform": "Shopee",
+      "storeLink": "https://shopee.com.my",
+      "isReserved": false
+    },
+    {
+      "id": "gift-2",
+      "title": "Philips Air Fryer XXL Smart Sensing",
+      "category": "Dapur",
+      "description": "Membantu masakan sihat keluarga kecil kami dengan cepat & praktikal.",
+      "priceEstimate": "RM 749.00",
+      "platform": "Lazada",
+      "storeLink": "https://lazada.com.my",
+      "isReserved": true
+    },
+    {
+      "id": "gift-3",
+      "title": "Dyson V8 Slim Fluffy Vacuum",
+      "category": "Elektronik",
+      "description": "Pembersih vakum tanpa wayar berkuasa tinggi untuk kediaman bersih.",
+      "priceEstimate": "RM 1,499.00",
+      "platform": "Shopee",
+      "storeLink": "https://shopee.com.my",
+      "isReserved": false
+    },
+    {
+      "id": "gift-4",
+      "title": "IKEA STRANDMON Wing Chair (Nordic Green)",
+      "category": "Ruang Tamu",
+      "description": "Kerusi santai selesa untuk sudut membaca dan beristirehat.",
+      "priceEstimate": "RM 899.00",
+      "platform": "IKEA",
+      "storeLink": "https://www.ikea.com/my/en/",
+      "isReserved": false
+    },
+    {
+      "id": "gift-5",
+      "title": "Tefal Ingenio Elegance 10-Piece Cookware Set",
+      "category": "Dapur",
+      "description": "Set kuali dan periuk jimat ruang dengan pemegang tanggal serbaguna.",
+      "priceEstimate": "RM 420.00",
+      "platform": "TikTok Shop",
+      "storeLink": "https://shop.tiktok.com",
+      "isReserved": false
+    }
+  ],
+  "blessings": [
+    {
+      "id": "doa-1",
+      "arabic": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+      "translation": "“Semoga Allah memberkati kamu dan melimpahkan keberkatan ke atasmu, serta menghimpunkan kamu berdua dalam kebaikan.”",
+      "source": "Hadis Riwayat Abu Daud & Tirmizi"
+    },
+    {
+      "id": "doa-2",
+      "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "translation": "“Wahai Tuhan kami, anugerahkanlah kepada kami pasangan-pasangan kami dan keturunan kami sebagai penyejuk hati (kami), dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.”",
+      "source": "Surah Al-Furqan : Ayat 74"
+    },
+    {
+      "id": "doa-3",
+      "arabic": "اللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِهِمَا كَمَا أَلَّفْتَ بَيْنَ آدَمَ وَحَوَّاءَ وَبَيْنَ مُحَمَّدٍ وَخَدِيجَةَ",
+      "translation": "“Ya Allah, satukanlah hati kedua mempelai ini sebagaimana Engkau menyatukan hati Adam dan Hawa, dan sebagaimana Engkau menyatukan hati Nabi Muhammad dan Khadijah.”",
+      "source": "Doa Walimatulurus Tradisi Melayu Islam"
+    }
+  ],
+  "admin": {
+    "pin": "037172"
+  },
+  "seo": {
+    "siteName": "Walimatulurus Alya & Ieman",
+    "title": "Undangan Walimatulurus Alya & Ieman",
+    "description": "Dengan penuh kesyukuran, kami menjemput anda ke Majlis Walimatulurus Alya & Ieman pada Sabtu, 20 Mac 2027 di Dataran Pachitan, Port Dickson.",
+    "url": "https://kadkahwin.iemanlaya.com",
+    "keywords": [
+      "Jemputan Kahwin",
+      "Walimatulurus",
+      "Alya dan Ieman",
+      "RSVP Kahwin",
+      "Kad Kahwin Digital",
+      "Wedding Invitation Malaysia",
+      "Port Dickson"
+    ]
+  },
+  "assets": {
+    "heroStemUrl": "/images/hero-stem.jpeg",
+    "monogramUrl": "",
+    "floralBottomUrl": "/images/floral-bottom.jpeg",
+    "floralLeftUrl": "/images/floral-left.jpeg",
+    "floralRightUrl": "/images/floral-right.jpeg",
+    "floralTopRightUrl": "/images/floral-right.jpeg",
+    "sunbirdUrl": "/images/sunbird.jpeg",
+    "butterflyUrl": "/images/butterfly.jpeg",
+    "qrMapsUrl": "",
+    "qrWazeUrl": ""
+  }
+}
