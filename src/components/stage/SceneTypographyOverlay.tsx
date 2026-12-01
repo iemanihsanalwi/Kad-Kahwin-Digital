@@ -1,24 +1,25 @@
 import React from 'react';
+import { QRCodeSVG } from 'qrcode.react';
 import type { QrOverrides, WeddingConfig } from '../../types/wedding';
 import { MonogramEmblem } from '../MonogramEmblem';
 
-interface QrPlaceholderCardProps {
+interface QrCodeCardProps {
   label: string;
+  value: string;
   imageUrl?: string;
-  href?: string;
   sizeClass?: string;
 }
 
-export const QrPlaceholderCard: React.FC<QrPlaceholderCardProps> = ({
+export const QrCodeCard: React.FC<QrCodeCardProps> = ({
   label,
+  value,
   imageUrl,
-  href,
-  sizeClass = 'w-24 h-24',
+  sizeClass = 'w-[104px] h-[104px]',
 }) => {
   const box = (
     <div className="flex flex-col items-center gap-1">
       <div
-        className={`${sizeClass} relative rounded-xl border-[1.5px] border-dashed border-[#D4AF37] bg-[#FDFBF7] flex items-center justify-center p-2 shadow-sm transition-transform hover:scale-[1.03]`}
+        className={`${sizeClass} relative rounded-xl border border-[#D4AF37] bg-[#FDFBF7] flex items-center justify-center p-2 shadow-sm transition-transform hover:scale-[1.03]`}
       >
         {imageUrl ? (
           <img
@@ -27,58 +28,15 @@ export const QrPlaceholderCard: React.FC<QrPlaceholderCardProps> = ({
             className="w-full h-full object-contain rounded-md"
           />
         ) : (
-          <svg
-            viewBox="0 0 80 80"
-            className="w-full h-full text-[#5C1622]/75"
-            fill="none"
-            aria-hidden="true"
-          >
-            {/* Three QR corner finder patterns */}
-            <rect
-              x="6"
-              y="6"
-              width="22"
-              height="22"
-              rx="3"
-              stroke="currentColor"
-              strokeWidth="2.4"
-            />
-            <rect x="12" y="12" width="10" height="10" rx="1.5" fill="#D4AF37" />
-
-            <rect
-              x="52"
-              y="6"
-              width="22"
-              height="22"
-              rx="3"
-              stroke="currentColor"
-              strokeWidth="2.4"
-            />
-            <rect x="58" y="12" width="10" height="10" rx="1.5" fill="#D4AF37" />
-
-            <rect
-              x="6"
-              y="52"
-              width="22"
-              height="22"
-              rx="3"
-              stroke="currentColor"
-              strokeWidth="2.4"
-            />
-            <rect x="12" y="58" width="10" height="10" rx="1.5" fill="#D4AF37" />
-
-            {/* Subtle decorative QR modules */}
-            <rect x="35" y="12" width="5" height="5" rx="1" fill="currentColor" opacity="0.45" />
-            <rect x="36" y="24" width="6" height="6" rx="1" fill="#D4AF37" opacity="0.65" />
-            <rect x="14" y="36" width="6" height="6" rx="1" fill="currentColor" opacity="0.45" />
-            <rect x="34" y="36" width="12" height="12" rx="2" stroke="#D4AF37" strokeWidth="1.8" />
-            <rect x="38" y="40" width="4" height="4" rx="0.8" fill="currentColor" />
-            <rect x="54" y="36" width="6" height="6" rx="1" fill="currentColor" opacity="0.45" />
-            <rect x="64" y="42" width="6" height="6" rx="1" fill="currentColor" opacity="0.45" />
-            <rect x="36" y="56" width="6" height="6" rx="1" fill="currentColor" opacity="0.45" />
-            <rect x="52" y="54" width="10" height="10" rx="2" stroke="currentColor" strokeWidth="2" opacity="0.65" />
-            <rect x="65" y="65" width="7" height="7" rx="1.2" fill="#D4AF37" opacity="0.7" />
-          </svg>
+          <QRCodeSVG
+            value={value}
+            size={86}
+            fgColor="#5C1622"
+            bgColor="#FDFBF7"
+            level="M"
+            includeMargin={false}
+            className="w-full h-full"
+          />
         )}
       </div>
       <span className="text-[11px] font-medium tracking-wide text-[#3B1E22]/90 text-center leading-tight max-w-[124px]">
@@ -87,19 +45,17 @@ export const QrPlaceholderCard: React.FC<QrPlaceholderCardProps> = ({
     </div>
   );
 
-  if (href) {
-    return (
-      <a
-        href={href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="pointer-events-auto focus:outline-none"
-      >
-        {box}
-      </a>
-    );
-  }
-  return box;
+  return (
+    <a
+      href={value}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label={label}
+      className="pointer-events-auto focus:outline-none"
+    >
+      {box}
+    </a>
+  );
 };
 
 interface SceneTypographyOverlayProps {
@@ -269,22 +225,22 @@ export const SceneTypographyOverlay: React.FC<SceneTypographyOverlayProps> = ({
               </div>
             </div>
 
-            {/* Two Styled QR Placeholders side-by-side */}
+            {/* Scannable Google Maps & Waze QR Codes side-by-side */}
             <div
               data-anim="s3"
               className="flex items-start justify-center gap-4 pt-1"
             >
-              <QrPlaceholderCard
-                label="QR Google Maps (Placeholder)"
+              <QrCodeCard
+                label="Google Maps"
+                value={config.event.googleMapsUrl}
                 imageUrl={mapsQr}
-                href={config.event.googleMapsUrl}
-                sizeClass="w-24 h-24"
+                sizeClass="w-[104px] h-[104px]"
               />
-              <QrPlaceholderCard
-                label="QR Waze (Placeholder)"
+              <QrCodeCard
+                label="Waze"
+                value={config.event.wazeUrl}
                 imageUrl={wazeQr}
-                href={config.event.wazeUrl}
-                sizeClass="w-24 h-24"
+                sizeClass="w-[104px] h-[104px]"
               />
             </div>
 
